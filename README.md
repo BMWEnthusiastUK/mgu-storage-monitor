@@ -1,12 +1,14 @@
 # MGU Storage Monitor
 
-A small, **read-only** storage-space monitor for BMW iDrive 7 head units with **MGU Store**. It shows **GB free** in green, GB used, total GB, and a usage bar. Values are decimal gigabytes (1 GB = 1,000,000,000 bytes).
+A small, **read-only** storage monitor for BMW iDrive 7 head units with **MGU Store**. Shows total, used, available and reserved/unavailable filesystem space, with a colour-coded gauge and percentage available. Values are decimal gigabytes (1 GB = 1,000,000,000 bytes).
+
+![Dashboard preview](preview.png)
 
 ## Tested status
 
-v1.2.3 has been installed and opened successfully on a 2021 BMW M4 G82 running iDrive 7 and MGU Store 0.9.35. The storage display was visually checked and works correctly. Compatibility with other vehicles and software versions remains unverified.
+v1.3.11 was visually verified on a 2021 BMW M4 G82 with iDrive 7. v1.4.0 retains its storage calculations and adjusts unit-label alignment; the updated layout was rendered locally but has not been verified in the car. Compatibility with other vehicles is unverified.
 
-The app reads local filesystem statistics and does **not** delete files, clean storage, modify vehicle firmware, or transmit readings to a server. Free filesystem space is **not necessarily the amount available for app installation**. Filesystem reserved space may make free + used smaller than total.
+The app reads filesystem statistics, preferring the filesystem associated with `/var/opt` when accessible. It does not measure the entire physical drive or individual app sizes. Reserved/unavailable space is the difference between total, used and available space. No deletion, firmware modification or network transmission is performed by the app.
 
 ## Install from USB (recommended)
 
