@@ -1,0 +1,21 @@
+{
+  "APP DATA STORAGE": "应用数据空间",
+  "App": "应用",
+  "Live": "实时",
+  "MGU Storage Monitor": "MGU 存储查看器",
+  "Read-only display of filesystem space on the head unit. No background monitoring, no deletion, no network access.": "只读查看车机文件系统容量和可用空间。",
+  "Round": "圆形",
+  "Simple": "简洁",
+  "TOTAL": "总计",
+  "USED": "已消耗",
+  "VAR OPT STORAGE": "系统扩展空间",
+  "available": "可用",
+  "busy": "控制单元忙",
+  "error": "错误",
+  "info": "信息",
+  "max": "最大",
+  "over": "高于",
+  "pace": "驾驶节奏",
+  "raw": "原始值",
+  "target": "目标"
+}
