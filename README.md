@@ -6,7 +6,7 @@ A small, **read-only** storage monitor for BMW iDrive 7 head units with **MGU St
 
 ## Tested status
 
-v1.3.11 was visually verified on a 2021 BMW M4 G82 with iDrive 7. v1.4.0 retains its storage calculations and adjusts unit-label alignment; the updated layout was rendered locally but has not been verified in the car. Compatibility with other vehicles is unverified.
+v1.4.0 has been successfully installed and tested on a 2021 BMW M4 G82 running iDrive 7. Compatibility with other vehicles, including iDrive 8, has not been verified by the original developer.
 
 The app reads filesystem statistics, preferring the filesystem associated with `/var/opt` when accessible. It does not measure the entire physical drive or individual app sizes. Reserved/unavailable space is the difference between total, used and available space. No deletion, firmware modification or network transmission is performed by the app.
 
